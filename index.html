@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Corrigido </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@KalleuCheats</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginScreen" class="login">
+  <h1>@KalleuCheats</h1>
+  <p class="subtitle">SISTEMA DE AUTENTICAÇÃO v1.0</p>
+
+  <div class="login-box">
+    <label>Digite a Senha</label>
+    <input type="password" id="passwordInput" placeholder="Digite a senha">
+    <button onclick="checkLogin()">ACESSAR PAINEL</button>
+    <p id="loginError" class="error"></p>
+  </div>
+</div>
+
+<div id="panelScreen" class="panel hidden">
+
+  <div class="tabs">
+    <div class="tab active" onclick="showTab('aimbot')">🎯 Aimbot</div>
+    <div class="tab" onclick="showTab('info')">ℹ️ Info</div>
+  </div>
+
+  <!-- AIMBOT -->
+  <div id="aimbotTab">
+
+    <div class="box">
+      <label><input type="checkbox"> Ativar Auxílio</label>
+    </div>
+
+    <div class="box">
+      <label>Ativar HS:</label>
+      <select>
+        <option>HS Pescoço</option>
+        <option>HS Cabeça</option>
+        <option>HS Peito</option>
+      </select>
+    </div>
+
+    <div class="box">
+      <label><input type="checkbox"> Forçar 120 FPS</label>
+    </div>
+
+    <div class="box">
+      <label><input type="checkbox"> Reduzir Recuo</label>
+    </div>
+
+    <div class="box">
+      <label><input type="checkbox"> Ativar Bypass</label>
+    </div>
+
+    <div class="box">
+      <div class="slider-header">
+        <span>Nível de Proteção:</span>
+        <span id="protecaoValue">50</span>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="protecaoSlider">
+    </div>
+
+    <button class="inject-btn" onclick="startInjection()">
+      INJETAR FUNÇÕES NO JOGO
+    </button>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="status" id="statusText"></div>
+
+    <button class="logout-btn" onclick="logout()">SAIR DO PAINEL</button>
+
+  </div>
+
+  <!-- INFO -->
+  <div id="infoTab" class="hidden box">
+    <p><strong>Criador:</strong> @KalleuCheats</p>
+    <p><strong>Instagram:</strong> 
+      <a href="https://www.instagram.com/kalleu_019" target="_blank">
+        @kalleu_019
+      </a>
+    </p>
+    <p><strong>Status do Sistema:</strong> Tudo Funcionando ✅</p>
+    <p><strong>Proteção:</strong> <span id="protecaoStatus">Ativada ✅</span></p>
+    <p><strong>Versão:</strong> Versão Beta</p>
+    <p><strong>Meta:</strong> 500 Seguidores</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
